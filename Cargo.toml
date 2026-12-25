@@ -63,7 +63,7 @@ num-derive = "0.5"
 rust_decimal = "1.43"
 chrono = { version = "0.4", default-features = false, features = ["std", "serde"] }
 itoa = "1.0"
-quick-xml = "0.42"
+quick-xml = "0.43"
 
 # TLS for ironfix-engine's optional `tls` feature (ADR-0009). Default
 # features off on both: no crypto provider is forced on a consumer (the
@@ -76,7 +76,7 @@ rcgen = { version = "0.14", default-features = false, features = ["crypto", "rin
 
 # SBE codec for the FIXP session messages (ironfix-fixp only). Approved by
 # ADR-0003; compatible 0.8 range, same author (joaquinbejar/IronSBE).
-ironsbe-core = "0.8"
+ironsbe-core = "0.9"
 
 # Benchmark harness (dev-dependency only; never linked into a published library)
 criterion = { version = "0.8", features = ["html_reports"] }
