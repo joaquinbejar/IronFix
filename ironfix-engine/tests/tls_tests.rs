@@ -168,6 +168,7 @@ impl Leaf {
 }
 
 fn provider() -> Arc<rustls::crypto::CryptoProvider> {
+    #[allow(deprecated)]
     Arc::new(rustls::crypto::ring::default_provider())
 }
 
