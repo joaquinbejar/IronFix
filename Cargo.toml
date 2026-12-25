@@ -63,7 +63,7 @@ num-derive = "0.5"
 rust_decimal = "1.43"
 chrono = { version = "0.4", default-features = false, features = ["std", "serde"] }
 itoa = "1.0"
-quick-xml = "0.42"
+quick-xml = "0.43"
 
 # TLS for ironfix-engine's optional `tls` feature (ADR-0009). Default
 # features off on both: no crypto provider is forced on a consumer (the
