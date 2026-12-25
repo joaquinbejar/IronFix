@@ -47,7 +47,7 @@ jobs:
           - { image: fix50sp2, port: 9882 }
           - { image: fast, port: 9890 }
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: docker/setup-buildx-action@v4
 
