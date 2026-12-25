@@ -53,7 +53,7 @@ jobs:
 
       # Build only; nothing is pushed to a registry from CI.
       - name: Build ${{ matrix.image }} image
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: Docker/${{ matrix.image }}.Dockerfile
