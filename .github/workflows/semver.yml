@@ -60,7 +60,7 @@ jobs:
           - ironfix-codegen
           - ironfix-example
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Check semver for ${{ matrix.package }}
         uses: obi1kenobi/cargo-semver-checks-action@v2
         with:
