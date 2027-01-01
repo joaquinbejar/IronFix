@@ -4,6 +4,17 @@ All notable changes to the IronFix workspace are recorded here. Versions
 follow [Semantic Versioning](https://semver.org/); while the workspace is at
 0.x, a change that breaks behaviour or the public API takes a minor bump.
 
+## Unreleased
+
+- `ironfix-fixp` (and `ironfix-engine` with the `fixp` feature) depend on
+  `ironsbe-core` 0.9 instead of 0.8 (#247), so a project can use IronFix's
+  FIXP session and IronSBE 0.9 codecs with a single `ironsbe-core` in its
+  dependency graph. The SBE primitives IronFix uses (`MessageHeader`,
+  `VarDataHeader`, `ReadBuffer`, `WriteBuffer`) are unchanged in 0.9, so FIXP
+  wire format and session behaviour do not change. No `ironsbe-core` type
+  appears in IronFix's public API, and `cargo-semver-checks` finds no break
+  in `ironfix-fixp` or `ironfix-engine`: this fits a patch release.
+
 ## 0.6.0 (2026-11-27)
 
 A sans-IO consumer can now build the session core and the synchronous store

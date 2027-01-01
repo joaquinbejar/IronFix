@@ -22,7 +22,7 @@ tests that exercise it; anything not listed as implemented is not.
   byte in `ironfix-fixp/spec/` with a provenance README (git blobs and SHA-256),
   as the input of a conformance test, and are excluded from the published
   package. Nothing is generated from the schema and none of its descriptions is
-  reused; the codec is written by hand on `ironsbe-core` 0.7 (`MessageHeader`,
+  reused; the codec is written by hand on `ironsbe-core` 0.9 (`MessageHeader`,
   `VarDataHeader`, `ReadBuffer`, `WriteBuffer`) and checked against it.
 
 ## Model
